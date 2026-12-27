@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shanto-89251.github.io/sitemap.xml
